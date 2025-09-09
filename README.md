@@ -1,0 +1,1 @@
+# myhaki-legal-adk-setup
